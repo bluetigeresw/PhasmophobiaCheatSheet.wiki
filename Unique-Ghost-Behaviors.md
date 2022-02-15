@@ -5,9 +5,7 @@ Some ghost behaviors are listed in the ingame journal or on the Phasmophobia wik
 | Ghost Type | Unique Behaviors |
 | --- | --- |
 | Banshee | Can be heard making noise on a parabolic microphone |
-| Demon | * Can hunt at any sanity Has further crucifix effectiveness range 
-* 20% less sanity drained from cursed objects 
-* Smudge sticks stop hunt for 1 min |
+| Demon | Can hunt at any sanity Has further crucifix effectiveness range / 20% less sanity drained from cursed objects / Smudge sticks stop hunt for 1 min |
 | Goryo | Will not roam frequently |
 | Hantu | Freezing breath can be seen while roaming during a hunt |
 | Jinn | Will never turn the power breaker off (if power breaker blown all lights will be off when power turned back on) / Can randomly drain 25% sanity / Will chase at fast speed until 2m away & then move at normal speed |
