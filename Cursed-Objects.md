@@ -7,6 +7,7 @@ There are 6 different possible cursed objects: Ouija Board, Voodoo Doll, Cursed 
 ## Sanity Deduction Rates
 
 | Question Type | Success Rate | Success Rate (Demon) |
+| --- | --- | --- |
 | Current Location | -40% | -32% |
 | Hide and Seek | -25% | -20% |
 | # of People in Room | -20% | -16% |
