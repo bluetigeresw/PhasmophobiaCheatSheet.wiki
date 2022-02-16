@@ -1,4 +1,10 @@
 # Table of Contents
+* [Home] [home]
+* [Unique Ghost Behaviors] [uniquebehaviors]
+* [Ghost Events] [ghostevents]
+* [Hunting] [hunting]
+* [Sanity Facts] [sanityfacts]
+* [Cursed Objects] [cursedobjects]
 
 [home]: https://github.com/bluetigeresw/PhasmophobiaCheatSheet/wiki
 [uniquebehaviors]: https://github.com/bluetigeresw/PhasmophobiaCheatSheet/wiki/Unique-Ghost-Behaviors
