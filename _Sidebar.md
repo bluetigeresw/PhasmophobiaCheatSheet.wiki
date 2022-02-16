@@ -1,6 +1,7 @@
 # Table of Contents
 * [Home]
-* [Unique Ghost Behaviors] [uniquebehaviors]
+          * [
+* [Unique Ghost Behaviors]
 * [Ghost Events] [ghostevents]
 * [Hunting] [hunting]
 * [Sanity Facts] [sanityfacts]
