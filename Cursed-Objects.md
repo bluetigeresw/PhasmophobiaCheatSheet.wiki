@@ -32,20 +32,20 @@ There are 6 different possible cursed objects: Ouija Board, Voodoo Doll, Cursed 
 
 ## Sanity Questions
 
-"What is my Sanity?"
-     * Healthy: >80%
-     * Good: 60%-80%
-     * Average: 40%-60%
-     * Bad: 20%-40%
-     * Awful: <20%
-"How crazy am I?" OR "How insane am I?"
-     * Not Very: >50%
-     * Very: 25%-50%
-     * Insane: <25%
-"Am I insane?"
-     * No: >90%
-     * Maybe: 20%-90%
-     * Yes: <20%
+### "What is my Sanity?"
+* Healthy: >80%
+* Good: 60%-80%
+* Average: 40%-60%
+* Bad: 20%-40%
+* Awful: <20%
+### "How crazy am I?" OR "How insane am I?"
+* Not Very: >50%
+* Very: 25%-50%
+* Insane: <25%
+### "Am I insane?"
+* No: >90%
+* Maybe: 20%-90%
+* Yes: <20%
 
 ## Using Board
 
