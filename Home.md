@@ -4,5 +4,5 @@ Here's a simple cheat sheet I made for all the useful but not publicly displayed
 ***
 
 
-Misc. facts that I didn't know where to place:
+**Misc. facts that I didn't know where to place:**
 * Breaker light limit -> 7 lights
