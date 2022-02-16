@@ -1,5 +1,5 @@
 # Table of Contents
-* [Home] [home]
+* [Home]
 * [Unique Ghost Behaviors] [uniquebehaviors]
 * [Ghost Events] [ghostevents]
 * [Hunting] [hunting]
