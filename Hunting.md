@@ -53,6 +53,7 @@ Ghosts will not be attracted by:
 # Hunt Duration
 
 | Difficulty | Setup Time | Small Map | Medium Map | Large Map |
+| --- | --- | --- | ---  | --- |
 | Amateur | 5m | 20s | 36s | 60s |
 | Intermediate | 2m 30s | 24s | 44s | 54s |
 | Professional & Nightmare | None | 33s | 53s | 1m 3s |
